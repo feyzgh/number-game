@@ -1,0 +1,12 @@
+[project]
+name = "number-guess"
+version = "0.1.0"
+description = "A simple 4-digit deduction game written in Python."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+number-guess = "number_game.app:main"
+
+[tool.setuptools]
+packages = ["number_game"]
